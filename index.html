@@ -3,39 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Admin Dashboard</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
-
     <div class="container">
+        <aside class="sidebar">
+            <a class="brand" href="#">
+                <img src="icons/dashboard.svg" alt="" aria-hidden="true">
+                <span>Dashboard</span>
+            </a>
 
-        <div class="sidebar">
+            <nav aria-label="Main navigation">
+                <ul class="navigation-list">
+                    <li><a href="#"><img src="icons/home.svg" alt="" aria-hidden="true"><span>Home</span></a></li>
+                    <li><a href="#"><img src="icons/account.svg" alt="" aria-hidden="true"><span>Profile</span></a></li>
+                    <li><a href="#"><img src="icons/message.svg" alt="" aria-hidden="true"><span>Messages</span></a></li>
+                    <li><a href="#"><img src="icons/history.svg" alt="" aria-hidden="true"><span>History</span></a></li>
+                    <li><a href="#"><img src="icons/tasks.svg" alt="" aria-hidden="true"><span>Tasks</span></a></li>
+                    <li><a href="#"><img src="icons/community.svg" alt="" aria-hidden="true"><span>Communities</span></a></li>
+                </ul>
 
-            <img src="icons/dashboard.svg" alt="Dashboard" id="dashboard-icon">
-            <h2>Dashboard</h2>
-            <img src="icons/home.svg" alt="home" class="icons">
-            <h4>Home</h4>
-            <img src="icons/account.svg" alt="account" class="icons">
-            <h4>Profile</h4>
-            <img src="icons/message.svg" alt="message" class="icons">
-            <h4>Messages</h4>
-            <img src="icons/history.svg" alt="history" class="icons">
-            <h4>History</h4>
-            <img src="icons/tasks.svg" alt="tasks" class="icons">
-            <h4>Tasks</h4>
-            <img src="icons/community.svg" alt="community" class="icons">
-            <h4>Community</h4>
-            <img src="icons/setting.svg" alt="setting" class="icons">
-            <h4>Setting</h4>
-            <img src="icons/support.svg" alt="support" class="icons">
-            <h4>Support</h4>
-            <img src="icons/privacy.svg" alt="privacy" class="icons">
-            <h4>Privacy</h4> 
-
-        </div>
-
+                <ul class="navigation-list navigation-list--secondary">
+                    <li><a href="#"><img src="icons/setting.svg" alt="" aria-hidden="true"><span>Settings</span></a></li>
+                    <li><a href="#"><img src="icons/support.svg" alt="" aria-hidden="true"><span>Support</span></a></li>
+                    <li><a href="#"><img src="icons/privacy.svg" alt="" aria-hidden="true"><span>Privacy</span></a></li>
+                </ul>
+            </nav>
+        </aside>
     </div>
 
 </body>
