@@ -12,12 +12,14 @@ body {
     min-height: 100vh;
     display: grid;
     grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr 4fr;
 }
 
 .sidebar {
     padding: 1.25rem;
     background-color: #1992d4;
     color: white;
+    grid-row: 1 / span 2;
 }
 
 .brand,
@@ -70,8 +72,8 @@ body {
     grid-template-areas:
         "search actions"
         "greeting buttons";
-    gap: 2rem 3rem;
-    align-content: center;
+    gap: 1rem 2rem;
+    align-content: start;
     padding: 1.25rem 3rem;
     box-shadow: 0 3px 8px rgb(0 0 0 / 15%);
 }
