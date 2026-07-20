@@ -7,9 +7,10 @@
 #dashboard-icon {
     height: 36px;
     width: 36px;
+    filter: invert(1);
 }
 
-img {
+.icons {
     height: 24px;
     width: 24px;
     filter: invert(1);
@@ -35,4 +36,83 @@ img {
 
 .icons {
     justify-self: center;
+}
+
+header {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+}
+
+header img {
+    height: 1.5rem;
+    width: 1.5rem;
+}
+
+form {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-left: 2rem;
+}
+
+input {
+    background-color: #f0f0f0;
+    border-radius: 10px;
+    width: 75%;
+}
+
+.user-info {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    gap: 1rem;
+    margin-right: 25%;
+}
+
+.profile-icon {
+    background-color: grey;
+    height: 2rem;
+    width: 2rem;
+    border-radius: 50%;
+}
+
+.user-name {
+    font-weight: bold;
+}
+
+.user-info-second {
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    margin-left: 2rem;
+}
+
+.profile-icon-second {
+    grid-row: 1 / span 2;
+    background-color: grey;
+    height: 4rem;
+    width: 4rem;
+    border-radius: 50%;
+    justify-self: center;
+    align-self: center;
+}
+
+.user-info-second > p {
+    font-size: x-small;
+    font-weight: bold;
+    align-self: end;
+}
+
+.buttons {
+    display: flex;
+    gap: 2rem;
+    align-items: center;
+}
+
+.buttons button {
+    color: white;
+    background-color: #00bbff;
+    height: 2rem;
+    width: 5.5rem;
+    border-radius: 20px;
+    border: none;
 }
