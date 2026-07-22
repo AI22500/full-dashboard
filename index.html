@@ -8,9 +8,7 @@
 </head>
 <body>
     <div class="container">
-
         <aside class="sidebar">
-
             <a class="brand" href="#">
                 <img src="icons/dashboard.svg" alt="" aria-hidden="true">
                 <span>Dashboard</span>
@@ -25,48 +23,65 @@
                     <li><a href="#"><img src="icons/tasks.svg" alt="" aria-hidden="true"><span>Tasks</span></a></li>
                     <li><a href="#"><img src="icons/community.svg" alt="" aria-hidden="true"><span>Communities</span></a></li>
                 </ul>
-
                 <ul class="navigation-list navigation-list--secondary">
                     <li><a href="#"><img src="icons/setting.svg" alt="" aria-hidden="true"><span>Settings</span></a></li>
                     <li><a href="#"><img src="icons/support.svg" alt="" aria-hidden="true"><span>Support</span></a></li>
                     <li><a href="#"><img src="icons/privacy.svg" alt="" aria-hidden="true"><span>Privacy</span></a></li>
                 </ul>
             </nav>
-            
         </aside>
 
         <header class="dashboard-header">
-
             <form class="search-form" role="search">
                 <label class="visually-hidden" for="site-search">Search</label>
                 <img src="icons/search.svg" alt="" aria-hidden="true">
                 <input id="site-search" name="search" type="search">
             </form>
-
             <div class="user-actions">
-                <button class="icon-button" type="button" aria-label="Notifications">
-                    <img src="icons/announce.svg" alt="" aria-hidden="true">
-                </button>
+                <button class="icon-button" type="button" aria-label="Notifications"><img src="icons/announce.svg" alt="" aria-hidden="true"></button>
                 <div class="avatar avatar--small" aria-hidden="true"></div>
                 <span class="user-name">Morgan Oakley</span>
             </div>
-
             <div class="user-greeting">
                 <div class="avatar avatar--large" aria-hidden="true"></div>
-                <div>
-                    <p>Hi there,</p>
-                    <p class="user-name user-name--large">Morgan Oakley (@morgan)</p>
-                </div>
+                <div><p>Hi there,</p><p class="user-name user-name--large">Morgan Oakley (@morgan)</p></div>
             </div>
-
-            <div class="action-buttons">
-                <button type="button">New</button>
-                <button type="button">Upload</button>
-                <button type="button">Share</button>
-            </div>
-
+            <div class="header-actions"><button type="button">New</button><button type="button">Upload</button><button type="button">Share</button></div>
         </header>
-    </div>
 
+        <main class="dashboard-main">
+            <section class="projects" aria-labelledby="projects-heading">
+                <h1 id="projects-heading">Your Projects</h1>
+                <div class="project-grid">
+                    <article class="project-card"><h2>Super Cool Project</h2><p>A compact description of this excellent project.</p><div class="card-actions"><button type="button" aria-label="Add Super Cool Project to favourites"><img src="icons/favorite.svg" alt=""></button><button type="button" aria-label="Follow Super Cool Project"><img src="icons/eye-plus.svg" alt=""></button><button type="button" aria-label="Share Super Cool Project"><img src="icons/share.svg" alt=""></button></div></article>
+                    <article class="project-card"><h2>Less Cool Project</h2><p>A project with a clear title, useful description, and actions.</p><div class="card-actions"><button type="button" aria-label="Add Less Cool Project to favourites"><img src="icons/favorite.svg" alt=""></button><button type="button" aria-label="Follow Less Cool Project"><img src="icons/eye-plus.svg" alt=""></button><button type="button" aria-label="Share Less Cool Project"><img src="icons/share.svg" alt=""></button></div></article>
+                    <article class="project-card"><h2>Impossible App</h2><p>An idea that is challenging now, but worth exploring.</p><div class="card-actions"><button type="button" aria-label="Add Impossible App to favourites"><img src="icons/favorite.svg" alt=""></button><button type="button" aria-label="Follow Impossible App"><img src="icons/eye-plus.svg" alt=""></button><button type="button" aria-label="Share Impossible App"><img src="icons/share.svg" alt=""></button></div></article>
+                    <article class="project-card"><h2>Easy Peasy App</h2><p>A simpler project that focuses on a polished user experience.</p><div class="card-actions"><button type="button" aria-label="Add Easy Peasy App to favourites"><img src="icons/favorite.svg" alt=""></button><button type="button" aria-label="Follow Easy Peasy App"><img src="icons/eye-plus.svg" alt=""></button><button type="button" aria-label="Share Easy Peasy App"><img src="icons/share.svg" alt=""></button></div></article>
+                    <article class="project-card"><h2>Ad Blocker</h2><p>A tool to improve reading and remove distractions.</p><div class="card-actions"><button type="button" aria-label="Add Ad Blocker to favourites"><img src="icons/favorite.svg" alt=""></button><button type="button" aria-label="Follow Ad Blocker"><img src="icons/eye-plus.svg" alt=""></button><button type="button" aria-label="Share Ad Blocker"><img src="icons/share.svg" alt=""></button></div></article>
+                    <article class="project-card"><h2>Money Maker</h2><p>A dashboard concept for turning project metrics into decisions.</p><div class="card-actions"><button type="button" aria-label="Add Money Maker to favourites"><img src="icons/favorite.svg" alt=""></button><button type="button" aria-label="Follow Money Maker"><img src="icons/eye-plus.svg" alt=""></button><button type="button" aria-label="Share Money Maker"><img src="icons/share.svg" alt=""></button></div></article>
+                </div>
+            </section>
+
+            <aside class="dashboard-side">
+                <section class="announcements" aria-labelledby="announcements-heading">
+                    <h2 id="announcements-heading">Announcements</h2>
+                    <div class="side-card announcement-list">
+                        <article><h3>Site Maintenance</h3><p>Our website will be briefly unavailable during scheduled maintenance this weekend.</p></article>
+                        <article><h3>Community Share Day</h3><p>Share what you have built, exchange feedback, and meet other learners.</p></article>
+                        <article><h3>Updated Privacy Policy</h3><p>Review the updates to understand how your data is handled.</p></article>
+                    </div>
+                </section>
+                <section class="trending" aria-labelledby="trending-heading">
+                    <h2 id="trending-heading">Trending</h2>
+                    <div class="side-card trending-list">
+                        <article><div class="avatar avatar--small" aria-hidden="true"></div><div><h3>@tegan</h3><p>World Peace Builder</p></div></article>
+                        <article><div class="avatar avatar--small" aria-hidden="true"></div><div><h3>@morgan</h3><p>Super Cool Project</p></div></article>
+                        <article><div class="avatar avatar--small" aria-hidden="true"></div><div><h3>@kendall</h3><p>Life Changing App</p></div></article>
+                        <article><div class="avatar avatar--small" aria-hidden="true"></div><div><h3>@alex</h3><p>No Traffic Maker</p></div></article>
+                    </div>
+                </section>
+            </aside>
+        </main>
+    </div>
 </body>
 </html>
